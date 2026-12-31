@@ -1,0 +1,36 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://microsoft.com">
+	<CodeSnippet Format="1.0.0">
+		<Header>
+			<Title>Employee Class Template</Title>
+			<Shortcut>empclass</Shortcut>
+			<Description>Generates a standard Emp class with Id, Name, Address, and EmpDetails()</Description>
+			<Author>Nishant Dongare</Author>
+			<SnippetTypes>
+				<SnippetType>Expansion</SnippetType>
+			</SnippetTypes>
+		</Header>
+		<Snippet>
+			<Declarations>
+				<Literal>
+					<ID>ClassName</ID>
+					<ToolTip>Name of the class</ToolTip>
+					<Default>Emp</Default>
+				</Literal>
+			</Declarations>
+			<Code Language="csharp">
+				<![CDATA[public class $ClassName$
+{
+    public int Id { get; set; }
+    public string Name { get; set; }
+    public string Address { get; set; }
+
+    public void EmpDetails()
+    {
+        Console.WriteLine($$"Id: {Id}, Name: {Name}, Address: {Address}");
+    }
+}$end$]]>
+			</Code>
+		</Snippet>
+	</CodeSnippet>
+</CodeSnippets>
