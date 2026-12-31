@@ -7,6 +7,7 @@ Reusable C# code snippets for Visual Studio (with one-click installer).
 | Shortcut | File | Description |
 | :--- | :--- | :--- |
 | `empclass` | `EmpClass.snippet` | Creates an `Emp` class with `Id`, `Name`, `Address`, and `EmpDetails()` |
+| `hrushi` | `EmpClass.snippet` | Generates a sample `List<Emp>` (`allEmps`) with 5 employee records |
 
 ## How to Install
 
@@ -14,7 +15,7 @@ Reusable C# code snippets for Visual Studio (with one-click installer).
 1. Click the green **`<> Code`** button at the top of this page and select **Download ZIP**.
 2. Extract the ZIP folder.
 3. Double-click **`install.bat`**.
-4. Open any `.cs` file in Visual Studio, type **`empclass`**, and press **`Tab`** twice (`Tab` + `Tab`).
+4. Open any `.cs` file in Visual Studio, type **`empclass`** or **`hrushi`**, and press **`Tab`** twice (`Tab` + `Tab`).
 
 ### Option 2: Manual Import via Visual Studio
 1. Download `EmpClass.snippet`.
@@ -23,5 +24,5 @@ Reusable C# code snippets for Visual Studio (with one-click installer).
 4. Click **Import...**, select `EmpClass.snippet`, choose **My Code Snippets**, and click **Finish > OK**.
 
 ## How to Add More Snippets (For Classmates & Teacher)
-1. Create a new `.snippet` file (you can copy `EmpClass.snippet` and edit the `<Shortcut>` and `<Code>` sections).
+1. Create a new `.snippet` file (or add another `<CodeSnippet>` block inside `EmpClass.snippet`).
 2. Click **Add file > Upload files** in this repository (or open a Pull Request) to share your snippet with everyone!
