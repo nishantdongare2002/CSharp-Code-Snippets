@@ -1,19 +1,23 @@
 @echo off
 echo Installing C# Code Snippets for Visual Studio...
 
-for /f "usebackq tokens=3*" %%A in (`reg query "HKCU\Software\Microsoft\Windows\CurrentVersion\Explorer\User Shell Folders" /v Personal`) do set DOCS=%%B
-call set DOCS=%DOCS%
+powershell -NoProfile -Command ^
+  "$paths = @([Environment]::GetFolderPath('MyDocuments'), \"$env:USERPROFILE\Documents\", \"$env:USERPROFILE\OneDrive\Documents\") | Select-Object -Unique; " ^
+  "$targets = foreach ($p in $paths) { if (Test-Path $p) { Get-ChildItem -Path $p -Directory -Filter 'Visual Studio*' -ErrorAction SilentlyContinue } }; " ^
+  "$installed = 0; " ^
+  "foreach ($vs in $targets) { " ^
+  "  $dest = Join-Path $vs.FullName 'Code Snippets\Visual C#\My Code Snippets'; " ^
+  "  if (Test-Path $dest) { " ^
+  "    Copy-Item -Path (Join-Path '%~dp0' '*.snippet') -Destination $dest -Force; " ^
+  "    Write-Host ('Installed into: ' + $vs.Name) -ForegroundColor Green; " ^
+  "    $installed++ " ^
+  "  } " ^
+  "}; " ^
+  "if ($installed -eq 0) { " ^
+  "  Write-Host 'Could not find My Code Snippets folder automatically.' -ForegroundColor Yellow; " ^
+  "  Write-Host 'Please import via Visual Studio: Tools > Code Snippets Manager > CSharp.' -ForegroundColor Yellow " ^
+  "} else { " ^
+  "  Write-Host 'Done! Open any .cs file and type your shortcut + Tab + Tab.' -ForegroundColor Cyan " ^
+  "}"
 
-if exist "%DOCS%\Visual Studio 2022\Code Snippets\Visual C#\My Code Snippets" (
-    copy /Y "*.snippet" "%DOCS%\Visual Studio 2022\Code Snippets\Visual C#\My Code Snippets\"
-    echo Installed into Visual Studio 2022!
-)
-
-if exist "%DOCS%\Visual Studio 2026\Code Snippets\Visual C#\My Code Snippets" (
-    copy /Y "*.snippet" "%DOCS%\Visual Studio 2026\Code Snippets\Visual C#\My Code Snippets\"
-    echo Installed into Visual Studio 2026!
-)
-
-echo.
-echo Done! Open any C# file in Visual Studio, type 'empclass', and press Tab twice.
 pause
