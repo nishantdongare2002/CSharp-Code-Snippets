@@ -14,7 +14,7 @@ Reusable C# code snippets for Visual Studio (with one-click installer).
 1. Click the green **`<> Code`** button at the top of this page and select **Download ZIP**.
 2. Extract the ZIP folder.
 3. Double-click **`install.bat`**.
-4. Open any `.cs` file in Visual Studio, type **`empclass`** or **`hrushi`**, and press **`Tab`** twice (`Tab` + `Tab`).
+4. Open any `.cs` file in Visual Studio, type **`empclass`** and press **`Tab`** twice (`Tab` + `Tab`).
 
 ### Option 2: Manual Import via Visual Studio
 1. Download `EmpClass.snippet`.
