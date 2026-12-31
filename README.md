@@ -7,7 +7,6 @@ Reusable C# code snippets for Visual Studio (with one-click installer).
 | Shortcut | File | Description |
 | :--- | :--- | :--- |
 | `empclass` | `EmpClass.snippet` | Creates an `Emp` class with `Id`, `Name`, `Address`, and `EmpDetails()` |
-| `hrushi` | `EmpClass.snippet` | Generates a sample `List<Emp>` (`allEmps`) with 5 employee records |
 
 ## How to Install
 
