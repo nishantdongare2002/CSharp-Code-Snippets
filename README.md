@@ -23,7 +23,7 @@ Reusable C# and XML code snippets for Visual Studio (with one-click installer).
 3. Change the **Language** dropdown at the top from *ASP.NET Web Forms* to **CSharp**, click **Import...**, select `EmpClass.snippet`, and choose **My Code Snippets**.
 4. *(Optional for `sot`)* Change the **Language** dropdown to **XML**, click **Import...**, select `EmpClass.snippet`, and choose **My XML Snippets**.
 
-## How to Add More Snippets (For Classmates & Teacher)
+## How to Add More Snippets
 1. Open `EmpClass.snippet` in Visual Studio and place your cursor in the blank space **above** the `sot` block (and before `</CodeSnippets>`).
 2. Press **`Ctrl + K, Ctrl + X`** → select **My XML Snippets** → select **Quick Shortcut Creator** (or press **Enter**). *(Note: XML files use `Ctrl + K, Ctrl + X` instead of `Tab + Tab`.)*
 3. Type your new shortcut word, press **`Tab`**, paste your C# code, and press **`Enter`**.
