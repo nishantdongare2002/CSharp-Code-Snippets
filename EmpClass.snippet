@@ -1,5 +1,7 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<CodeSnippets xmlns="http://microsoft.com">
+<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://schemas.microsoft.com/VisualStudio/2005/CodeSnippet">
+
+	<!-- SHORTCUT 1: empclass (Works in .cs files) -->
 	<CodeSnippet Format="1.0.0">
 		<Header>
 			<Title>Employee Class Template</Title>
@@ -18,8 +20,7 @@
 					<Default>Emp</Default>
 				</Literal>
 			</Declarations>
-			<Code Language="csharp">
-				<![CDATA[public class $ClassName$
+			<Code Language="csharp"><![CDATA[public class $ClassName$
 {
     public int Id { get; set; }
     public string Name { get; set; }
@@ -29,8 +30,98 @@
     {
         Console.WriteLine($$"Id: {Id}, Name: {Name}, Address: {Address}");
     }
-}$end$]]>
-			</Code>
+}$end$]]></Code>
 		</Snippet>
 	</CodeSnippet>
+
+
+	<!-- =========================================================================
+	     ADD NEW SHORTCUTS HERE (Above the below that one code block and before </CodeSnippets>)
+		 if you want to create a new your own snippet or shortcut
+	     1. Place your cursor in the blank space below.
+	     2. Press Ctrl + K and X  -> select My XML Snippets  -> select Quick Shortcut Creator (or press Enter).
+	     3. Type your shortcut name, press Tab, paste your C# code, and press Enter.
+		 4. Save file and just Double click on install.bat file
+	     ========================================================================= -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	<!-- SHORTCUT 2: sot (Works directly inside .snippet XML files) -->
+	<CodeSnippet Format="1.0.0">
+		<Header>
+			<Title>Quick Shortcut Creator</Title>
+			<Shortcut>sot</Shortcut>
+			<Description>Generates a minimal CodeSnippet XML block directly inside .snippet files</Description>
+			<Author>Nishant Dongare</Author>
+			<SnippetTypes>
+				<SnippetType>Expansion</SnippetType>
+			</SnippetTypes>
+		</Header>
+		<Snippet>
+			<Declarations>
+				<Literal>
+					<ID>ShortcutName</ID>
+					<ToolTip>Type your shortcut word</ToolTip>
+					<Default>myshort</Default>
+				</Literal>
+				<Literal>
+					<ID>CodeBody</ID>
+					<ToolTip>Write or paste your C# logic here</ToolTip>
+					<Default>// Paste C# logic here</Default>
+				</Literal>
+			</Declarations>
+			<Code Language="XML"><![CDATA[<CodeSnippet Format="1.0.0">
+	<Header>
+		<Title>$ShortcutName$</Title>
+		<Shortcut>$ShortcutName$</Shortcut>
+	</Header>
+	<Snippet>
+		<Code Language="csharp"><![CDATA[$CodeBody$]]]]><![CDATA[></Code>
+	</Snippet>
+</CodeSnippet>$end$]]></Code>
+		</Snippet>
+	</CodeSnippet>
+
 </CodeSnippets>
